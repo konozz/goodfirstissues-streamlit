@@ -8,7 +8,7 @@ This project explores Streamlit's potential as a general-purpose web frontend fr
 
 ## Deployment
 
-The [deploy](https://github.com/zyfy29/goodfirstissues-streamlit/tree/deploy) branch is deployed in Streamlit Cloud https://goodfirstissues.streamlit.app/ by free.
+The [deploy](https://github.com/konozz/goodfirstissues-streamlit/tree/deploy) branch contains the Streamlit app. The existing Streamlit Cloud URL is https://goodfirstissues.streamlit.app/.
 
 ## Development
 
